@@ -1,10 +1,13 @@
 name: Chromatic
 
+# 자동 실행 끔(2026-12-08) — 저장소에 CHROMATIC_PROJECT_TOKEN 시크릿이 없어 푸시마다 실패했음.
+# 다시 쓰려면 시크릿을 등록한 뒤 아래 주석을 풀거나, Actions 탭에서 "Run workflow"로 직접 실행.
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
+  # push:
+  #   branches: [main]
+  # pull_request:
+  #   branches: [main]
 
 jobs:
   chromatic:
