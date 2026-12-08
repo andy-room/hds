@@ -1,4 +1,6 @@
-/* HDS Border Width Tokens */
+/* HDS Border Width Tokens
+ * 출처: Figma 🖤 HDS Variables › Semantic (border-width/*), 2026-12-08 동기화 — 값 변경 없음
+ */
 
 :root {
   --border-1: 1px;  /* 기본 테두리, 구분선 */

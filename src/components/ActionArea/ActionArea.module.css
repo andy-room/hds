@@ -15,7 +15,7 @@
 }
 
 .root:hover {
-  background-color: var(--bg-ghost);
+  background-color: var(--role-hover);
 }
 
 .root:active {

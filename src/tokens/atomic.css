@@ -1,0 +1,182 @@
+/* HDS Atomic Colors — 원시 팔레트 (참조용 · 컴포넌트에 직접 사용 금지)
+ * 출처: Figma 🖤 HDS Variables › Atomic (color/*), 2026-12-08 동기화
+ * 컴포넌트는 colors.css의 Theme 토큰을 쓰세요.
+ */
+
+:root {
+  --color-gray-100: #F7F7F8;
+  --color-gray-200: #F4F4F5;
+  --color-gray-300: #EAEBEC;
+  --color-gray-400: #E1E2E4;
+  --color-gray-500: #DBDCDF;
+  --color-gray-600: #C2C4C8;
+  --color-gray-700: #AEB0B6;
+  --color-gray-800: #989BA2;
+  --color-gray-900: #878A93;
+  --color-gray-1000: #70737C;
+  --color-gray-1100: #5A5C63;
+  --color-gray-1200: #46474C;
+  --color-gray-1300: #333438;
+  --color-gray-1400: #292A2D;
+  --color-gray-1500: #212225;
+  --color-gray-1600: #1B1C1E;
+  --color-gray-1700: #171719;
+  --color-gray-1800: #0F0F10;
+
+  --color-red-100: #FFF7F7;
+  --color-red-200: #FFEEF0;
+  --color-red-300: #FED5D9;
+  --color-red-400: #FDABB4;
+  --color-red-500: #FC828E;
+  --color-red-600: #FB5869;
+  --color-red-700: #FA2E43;
+  --color-red-800: #C82536;
+  --color-red-900: #961C28;
+  --color-red-1000: #64121B;
+  --color-red-1100: #32090D;
+
+  --color-red-orange-100: #FFF9F5;
+  --color-red-orange-200: #FFF2EB;
+  --color-red-orange-300: #FFDFCC;
+  --color-red-orange-400: #FFBF99;
+  --color-red-orange-500: #FF9E66;
+  --color-red-orange-600: #FF7E33;
+  --color-red-orange-700: #FF5D00;
+  --color-red-orange-800: #CC4B00;
+  --color-red-orange-900: #993800;
+  --color-red-orange-1000: #662600;
+  --color-red-orange-1100: #331300;
+
+  --color-orange-100: #FFFBF5;
+  --color-orange-200: #FFF6EB;
+  --color-orange-300: #FFE9CC;
+  --color-orange-400: #FFD399;
+  --color-orange-500: #FFBE66;
+  --color-orange-600: #FFA833;
+  --color-orange-700: #FF9200;
+  --color-orange-800: #CC7500;
+  --color-orange-900: #995800;
+  --color-orange-1000: #663A00;
+  --color-orange-1100: #331D00;
+
+  --color-yellow-100: #FFFEF6;
+  --color-yellow-200: #FFFDED;
+  --color-yellow-300: #FFFBD3;
+  --color-yellow-400: #FFF6A8;
+  --color-yellow-500: #FFF27C;
+  --color-yellow-600: #FFED51;
+  --color-yellow-700: #FFE925;
+  --color-yellow-800: #CCBA1E;
+  --color-yellow-900: #998C16;
+  --color-yellow-1000: #665D0F;
+  --color-yellow-1100: #332F07;
+
+  --color-lime-100: #F8FDF5;
+  --color-lime-200: #F2FBEB;
+  --color-lime-300: #DEF5CD;
+  --color-lime-400: #BCEC9B;
+  --color-lime-500: #9BE268;
+  --color-lime-600: #79D936;
+  --color-lime-700: #58CE04;
+  --color-lime-800: #46A603;
+  --color-lime-900: #357C02;
+  --color-lime-1000: #235302;
+  --color-lime-1100: #122901;
+
+  --color-green-100: #F5FCF7;
+  --color-green-200: #EBFAF0;
+  --color-green-300: #CCF2D9;
+  --color-green-400: #99E5B3;
+  --color-green-500: #66D98C;
+  --color-green-600: #33CC66;
+  --color-green-700: #00BF40;
+  --color-green-800: #009933;
+  --color-green-900: #007326;
+  --color-green-1000: #004C1A;
+  --color-green-1100: #00260D;
+
+  --color-cyan-100: #F5FCFE;
+  --color-cyan-200: #EBFAFC;
+  --color-cyan-300: #CCF2F8;
+  --color-cyan-400: #99E5F2;
+  --color-cyan-500: #66D7EB;
+  --color-cyan-600: #33CAE5;
+  --color-cyan-700: #00BDDE;
+  --color-cyan-800: #0097B2;
+  --color-cyan-900: #007185;
+  --color-cyan-1000: #004C59;
+  --color-cyan-1100: #00262C;
+
+  --color-sky-100: #F5FCFF;
+  --color-sky-200: #EBF9FF;
+  --color-sky-300: #CCEFFF;
+  --color-sky-400: #99DFFF;
+  --color-sky-500: #66CEFF;
+  --color-sky-600: #33BEFF;
+  --color-sky-700: #00AEFF;
+  --color-sky-800: #008BCC;
+  --color-sky-900: #006899;
+  --color-sky-1000: #004666;
+  --color-sky-1100: #002333;
+
+  --color-blue-100: #F5F9FF;
+  --color-blue-200: #EBF3FF;
+  --color-blue-300: #CCE0FF;
+  --color-blue-400: #99C2FF;
+  --color-blue-500: #66A3FF;
+  --color-blue-600: #3385FF;
+  --color-blue-700: #0066FF;
+  --color-blue-800: #0052CC;
+  --color-blue-900: #003D99;
+  --color-blue-1000: #002966;
+  --color-blue-1100: #001433;
+
+  --color-violet-100: #F9F7FE;
+  --color-violet-200: #F3F0FE;
+  --color-violet-300: #E0D9FC;
+  --color-violet-400: #C1B3FA;
+  --color-violet-500: #A38DF7;
+  --color-violet-600: #8467F5;
+  --color-violet-700: #6541F2;
+  --color-violet-800: #5134C2;
+  --color-violet-900: #3D2791;
+  --color-violet-1000: #281A61;
+  --color-violet-1100: #140D30;
+
+  --color-purple-100: #FDF8FF;
+  --color-purple-200: #FBF2FF;
+  --color-purple-300: #F5DEFF;
+  --color-purple-400: #EABDFF;
+  --color-purple-500: #E09BFF;
+  --color-purple-600: #D57AFF;
+  --color-purple-700: #CB59FF;
+  --color-purple-800: #A247CC;
+  --color-purple-900: #7A3599;
+  --color-purple-1000: #512466;
+  --color-purple-1100: #291233;
+
+  --color-pink-100: #FFF8FE;
+  --color-pink-200: #FEF1FC;
+  --color-pink-300: #FDDDF8;
+  --color-pink-400: #FBBAF0;
+  --color-pink-500: #F998E9;
+  --color-pink-600: #F775E1;
+  --color-pink-700: #F553DA;
+  --color-pink-800: #C442AE;
+  --color-pink-900: #933283;
+  --color-pink-1000: #622157;
+  --color-pink-1100: #31112C;
+
+  --color-role-info: #0066FF;
+  --color-role-success: #00BF40;
+  --color-role-warning: #FF9200;
+  --color-role-error: #FA2E43;
+
+  --color-brand-hunet-red: #FA2E43;
+  --color-brand-gonom-violet: #6541F2;
+  --color-brand-company-primary: #0066FF; /* color/blue/700 */
+
+  --color-white: #FFFFFF;
+
+  --color-black: #000000;
+}

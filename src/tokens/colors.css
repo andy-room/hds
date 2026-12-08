@@ -1,154 +1,194 @@
 /* HDS Color Tokens — Theme Collection
- *
- * 구조: Atomic(원시값) → Semantic → Theme(light/dark) → 컴포넌트
- * 컴포넌트에는 Theme 토큰만 사용합니다.
- *
- * Atomic 색상 (참조용 — 컴포넌트에 직접 사용 금지)
- * gray: #F7F7F8(100) ... #0F0F10(1800)
- * blue: #EBF3FF ... #0052CC
- * red: #FFF7F7 ... #C82536
+ * 출처: Figma 🖤 HDS (ACoyfy1EcWnzwBDPZ39vIz) Variables › Theme (light · dark), 2026-12-08 동기화
+ * 구조: Atomic(원시값, atomic.css) → Theme(light/dark) → 컴포넌트
+ * 컴포넌트에는 Theme 토큰만 사용합니다. 이름 = Figma 변수 이름(그룹/이름 → --그룹-이름, background · line 그룹은 접두사 생략).
  */
 
 /* ─── Light mode (기본값) ─── */
 :root {
   /* Brand */
-  --brand-hunet-red: #FA2E43;
-  --brand-gonom-violet: #6541F2;
-  /* company-* = 활성 브랜드 컬러 세트. 기본값은 hunet-red 기준 */
-  --brand-company-primary:  #FA2E43;
-  --brand-company-strong:   #C82536;
-  --brand-company-muted:    #FA2E43;
-  --brand-company-subtle:   #FDABB4;
-  --brand-company-faint:    #FFF7F7;
-  --brand-company-ghost:    rgba(250, 46, 67, 0.08);
+  --brand-company-primary: #0066FF; /* color/brand/company-primary */
+  --brand-company-strong:  rgba(37, 37, 37, 0.5);
+  --brand-company-muted:   rgba(226, 226, 226, 0.3);
+  --brand-company-subtle:  rgba(226, 226, 226, 0.5);
+  --brand-company-faint:   rgba(255, 255, 255, 0.8);
+  --brand-company-ghost:   rgba(255, 255, 255, 0.9);
+  --brand-hunet-red:       #FA2E43; /* color/brand/hunet-red */
+  --brand-gonom-violet:    #6541F2; /* color/brand/gonom-violet */
 
   /* Background */
-  --bg-surface:  #FFFFFF;
-  --bg-page:     #F7F7F8;
-  --bg-dim:      rgba(0, 0, 0, 0.5);
-  --bg-strong:   #F4F4F5;
-  --bg-muted:    #EAEBEC;
-  --bg-subtle:   #DBDCDF;
-  --bg-faint:    #C2C4C8;
-  --bg-ghost:    rgba(23, 23, 25, 0.06);
+  --bg-surface: #FFFFFF; /* color/white */
+  --bg-page:    #F7F7F8; /* color/gray/100 */
+  --bg-dim:     rgba(0, 0, 0, 0.25);
+  --bg-ghost:   #F4F4F5; /* color/gray/200 */
+  --bg-faint:   #EAEBEC; /* color/gray/300 */
+  --bg-subtle:  #DBDCDF; /* color/gray/500 */
+  --bg-muted:   #AEB0B6; /* color/gray/700 */
+  --bg-strong:  #878A93; /* color/gray/900 */
 
-  /* Static (라이트·다크 무관 고정값) */
-  --static-white: #FFFFFF;
-  --static-black: #000000;
+  /* Static (라이트 · 다크 무관 고정값) */
+  --static-white: #FFFFFF; /* color/white */
+  --static-black: #000000; /* color/black */
 
   /* Line */
-  --line-layout:  #E1E2E4;
-  --line-outline: #C2C4C8;
-  --line-strong:  #AEB0B6;
-  --line-heavy:   #70737C;
+  --line-layout:  #EAEBEC; /* color/gray/300 */
+  --line-outline: #E1E2E4; /* color/gray/400 */
+  --line-strong:  #AEB0B6; /* color/gray/700 */
+  --line-heavy:   #70737C; /* color/gray/1000 */
 
   /* Interaction */
-  --interaction-button-neutral: rgba(255, 255, 255, 0.96);
-  --interaction-button-subtle:  rgba(255, 255, 255, 0.4);
-  --interaction-selected-fill:  #EBF3FF;
-  --interaction-overlay-bg:     rgba(0, 0, 0, 0.5);
+  --interaction-button-neutral:  #292A2D; /* color/gray/1400 */
+  --interaction-button-subtle:   #70737C; /* color/gray/1000 */
+  --interaction-selected-fill:   #46474C; /* color/gray/1200 */
+  --interaction-overlay-bg:      rgba(255, 255, 255, 0.96);
   --interaction-overlay-outline: rgba(255, 255, 255, 0.4);
-  --interaction-text-hover:     rgba(23, 23, 25, 0.06);
-  --interaction-text-pressed:   rgba(23, 23, 25, 0.1);
+
+  /* Role (상태 오버레이 · 비활성) */
+  --role-hover:    rgba(0, 0, 0, 0.03);
+  --role-pressed:  rgba(0, 0, 0, 0.05);
+  --role-disabled: #EAEBEC; /* color/gray/300 */
 
   /* Typography */
-  --typography-black-100:      #171719;
+  --typography-black-100:      #171719; /* color/gray/1700 */
   --typography-black-80:       rgba(23, 23, 25, 0.8);
   --typography-black-60:       rgba(23, 23, 25, 0.6);
   --typography-black-45:       rgba(23, 23, 25, 0.45);
   --typography-black-disabled: rgba(23, 23, 25, 0.25);
-  --typography-white-100:      #FFFFFF;
+  --typography-white-100:      #FFFFFF; /* color/white */
   --typography-white-80:       rgba(255, 255, 255, 0.8);
   --typography-white-60:       rgba(255, 255, 255, 0.6);
   --typography-white-45:       rgba(255, 255, 255, 0.45);
   --typography-white-disabled: rgba(255, 255, 255, 0.25);
 
   /* Icon */
-  --icon-reset-color-round:   #70737C;
-  --icon-success-color-round: #009933;
-  --icon-warning-color-round: #FF9200;
-  --icon-error-color-round:   #FA2E43;
-  --icon-info-color-round:    #0066FF;
-  --icon-solid:               #171719;
+  --icon-reset-color-round:   rgba(23, 23, 25, 0.25);
+  --icon-success-color-round: #00BF40; /* color/role/success */
+  --icon-warning-color-round: #FF9200; /* color/role/warning */
+  --icon-error-color-round:   #FA2E43; /* color/role/error */
+  --icon-info-color-round:    #0066FF; /* color/role/info */
+  --icon-solid:               rgba(23, 23, 25, 0.8);
 
-  /* Role colors (상태별 배경) */
-  --role-success-bg: #EBFAF0;
-  --role-success-fg: #009933;
-  --role-warning-bg: #FFF6EB;
-  --role-warning-fg: #FF9200;
-  --role-error-bg:   #FFF7F7;
-  --role-error-fg:   #FA2E43;
-  --role-info-bg:    #EBF3FF;
-  --role-info-fg:    #0066FF;
+  /* Drop shadow 색 (shadow.css가 사용) */
+  --dropshadow-sm: rgba(0, 0, 0, 0.05);
+  --dropshadow-md: rgba(0, 0, 0, 0.1);
+  --dropshadow-lg: rgba(0, 0, 0, 0.4);
 }
 
 /* ─── Dark mode ─── */
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg-surface:  #1B1C1E;
-    --bg-page:     #0F0F10;
-    --bg-strong:   #212225;
-    --bg-muted:    #292A2D;
-    --bg-subtle:   #333438;
-    --bg-faint:    #46474C;
-    --bg-ghost:    rgba(247, 247, 248, 0.06);
+    /* Brand */
+    --brand-company-strong: rgba(219, 220, 223, 0.5);
+    --brand-company-muted:  rgba(51, 52, 56, 0.3);
+    --brand-company-subtle: rgba(51, 52, 56, 0.5);
+    --brand-company-faint:  rgba(27, 28, 30, 0.8);
+    --brand-company-ghost:  rgba(27, 28, 30, 0.9);
 
-    --line-layout:  #333438;
-    --line-outline: #46474C;
-    --line-strong:  #70737C;
-    --line-heavy:   #AEB0B6;
+    /* Background */
+    --bg-surface: #1B1C1E; /* color/gray/1600 */
+    --bg-page:    #0F0F10; /* color/gray/1800 */
+    --bg-dim:     rgba(0, 0, 0, 0.5);
+    --bg-ghost:   #292A2D; /* color/gray/1400 */
+    --bg-faint:   #333438; /* color/gray/1300 */
+    --bg-subtle:  #70737C; /* color/gray/1000 */
+    --bg-muted:   #878A93; /* color/gray/900 */
+    --bg-strong:  #989BA2; /* color/gray/800 */
 
-    --interaction-button-neutral: rgba(24, 28, 30, 0.86);
-    --interaction-button-subtle:  rgba(24, 28, 30, 0.5);
-    --interaction-selected-fill:  rgba(51, 133, 255, 0.15);
-    --interaction-text-hover:     rgba(247, 247, 248, 0.06);
-    --interaction-text-pressed:   rgba(247, 247, 248, 0.1);
+    /* Line */
+    --line-layout:  #292A2D; /* color/gray/1400 */
+    --line-outline: #333438; /* color/gray/1300 */
+    --line-strong:  #70737C; /* color/gray/1000 */
+    --line-heavy:   #AEB0B6; /* color/gray/700 */
 
-    --typography-black-100:      #F7F7F8;
-    --typography-black-80:       rgba(247, 247, 248, 0.8);
-    --typography-black-60:       rgba(247, 247, 248, 0.6);
-    --typography-black-45:       rgba(247, 247, 248, 0.45);
-    --typography-black-disabled: rgba(247, 247, 248, 0.25);
+    /* Interaction */
+    --interaction-button-neutral:  #70737C; /* color/gray/1000 */
+    --interaction-button-subtle:   #46474C; /* color/gray/1200 */
+    --interaction-selected-fill:   #70737C; /* color/gray/1000 */
+    --interaction-overlay-bg:      rgba(24, 28, 30, 0.86);
+    --interaction-overlay-outline: rgba(24, 28, 30, 0.5);
 
-    --icon-solid: #F7F7F8;
+    /* Role (상태 오버레이 · 비활성) */
+    --role-hover:    rgba(255, 255, 255, 0.05);
+    --role-pressed:  rgba(255, 255, 255, 0.05);
+    --role-disabled: #292A2D; /* color/gray/1400 */
 
-    --role-success-bg: rgba(0, 153, 51, 0.15);
-    --role-warning-bg: rgba(255, 146, 0, 0.15);
-    --role-error-bg:   rgba(250, 46, 67, 0.15);
-    --role-info-bg:    rgba(0, 102, 255, 0.15);
+    /* Typography */
+    --typography-black-100:      #F4F4F5; /* color/gray/200 */
+    --typography-black-80:       rgba(247, 247, 248, 0.75);
+    --typography-black-60:       rgba(247, 247, 248, 0.55);
+    --typography-black-45:       rgba(247, 247, 248, 0.4);
+    --typography-black-disabled: rgba(247, 247, 248, 0.3);
+    --typography-white-100:      #171719; /* color/gray/1700 */
+    --typography-white-80:       rgba(23, 23, 25, 0.8);
+    --typography-white-60:       rgba(23, 23, 25, 0.6);
+    --typography-white-45:       rgba(23, 23, 25, 0.45);
+    --typography-white-disabled: rgba(23, 23, 25, 0.25);
+
+    /* Icon */
+    --icon-reset-color-round: rgba(247, 247, 248, 0.3);
+    --icon-solid:             rgba(247, 247, 248, 0.75);
+
+    /* Drop shadow 색 (shadow.css가 사용) */
+    --dropshadow-sm: rgba(0, 0, 0, 0.15);
+    --dropshadow-md: rgba(0, 0, 0, 0.3);
+    --dropshadow-lg: #000000;
   }
 }
 
 [data-theme='dark'] {
-  --bg-surface:  #1B1C1E;
-  --bg-page:     #0F0F10;
-  --bg-strong:   #212225;
-  --bg-muted:    #292A2D;
-  --bg-subtle:   #333438;
-  --bg-faint:    #46474C;
-  --bg-ghost:    rgba(247, 247, 248, 0.06);
+  /* Brand */
+  --brand-company-strong: rgba(219, 220, 223, 0.5);
+  --brand-company-muted:  rgba(51, 52, 56, 0.3);
+  --brand-company-subtle: rgba(51, 52, 56, 0.5);
+  --brand-company-faint:  rgba(27, 28, 30, 0.8);
+  --brand-company-ghost:  rgba(27, 28, 30, 0.9);
 
-  --line-layout:  #333438;
-  --line-outline: #46474C;
-  --line-strong:  #70737C;
-  --line-heavy:   #AEB0B6;
+  /* Background */
+  --bg-surface: #1B1C1E; /* color/gray/1600 */
+  --bg-page:    #0F0F10; /* color/gray/1800 */
+  --bg-dim:     rgba(0, 0, 0, 0.5);
+  --bg-ghost:   #292A2D; /* color/gray/1400 */
+  --bg-faint:   #333438; /* color/gray/1300 */
+  --bg-subtle:  #70737C; /* color/gray/1000 */
+  --bg-muted:   #878A93; /* color/gray/900 */
+  --bg-strong:  #989BA2; /* color/gray/800 */
 
-  --interaction-button-neutral: rgba(24, 28, 30, 0.86);
-  --interaction-button-subtle:  rgba(24, 28, 30, 0.5);
-  --interaction-selected-fill:  rgba(51, 133, 255, 0.15);
-  --interaction-text-hover:     rgba(247, 247, 248, 0.06);
-  --interaction-text-pressed:   rgba(247, 247, 248, 0.1);
+  /* Line */
+  --line-layout:  #292A2D; /* color/gray/1400 */
+  --line-outline: #333438; /* color/gray/1300 */
+  --line-strong:  #70737C; /* color/gray/1000 */
+  --line-heavy:   #AEB0B6; /* color/gray/700 */
 
-  --typography-black-100:      #F7F7F8;
-  --typography-black-80:       rgba(247, 247, 248, 0.8);
-  --typography-black-60:       rgba(247, 247, 248, 0.6);
-  --typography-black-45:       rgba(247, 247, 248, 0.45);
-  --typography-black-disabled: rgba(247, 247, 248, 0.25);
+  /* Interaction */
+  --interaction-button-neutral:  #70737C; /* color/gray/1000 */
+  --interaction-button-subtle:   #46474C; /* color/gray/1200 */
+  --interaction-selected-fill:   #70737C; /* color/gray/1000 */
+  --interaction-overlay-bg:      rgba(24, 28, 30, 0.86);
+  --interaction-overlay-outline: rgba(24, 28, 30, 0.5);
 
-  --icon-solid: #F7F7F8;
+  /* Role (상태 오버레이 · 비활성) */
+  --role-hover:    rgba(255, 255, 255, 0.05);
+  --role-pressed:  rgba(255, 255, 255, 0.05);
+  --role-disabled: #292A2D; /* color/gray/1400 */
 
-  --role-success-bg: rgba(0, 153, 51, 0.15);
-  --role-warning-bg: rgba(255, 146, 0, 0.15);
-  --role-error-bg:   rgba(250, 46, 67, 0.15);
-  --role-info-bg:    rgba(0, 102, 255, 0.15);
+  /* Typography */
+  --typography-black-100:      #F4F4F5; /* color/gray/200 */
+  --typography-black-80:       rgba(247, 247, 248, 0.75);
+  --typography-black-60:       rgba(247, 247, 248, 0.55);
+  --typography-black-45:       rgba(247, 247, 248, 0.4);
+  --typography-black-disabled: rgba(247, 247, 248, 0.3);
+  --typography-white-100:      #171719; /* color/gray/1700 */
+  --typography-white-80:       rgba(23, 23, 25, 0.8);
+  --typography-white-60:       rgba(23, 23, 25, 0.6);
+  --typography-white-45:       rgba(23, 23, 25, 0.45);
+  --typography-white-disabled: rgba(23, 23, 25, 0.25);
+
+  /* Icon */
+  --icon-reset-color-round: rgba(247, 247, 248, 0.3);
+  --icon-solid:             rgba(247, 247, 248, 0.75);
+
+  /* Drop shadow 색 (shadow.css가 사용) */
+  --dropshadow-sm: rgba(0, 0, 0, 0.15);
+  --dropshadow-md: rgba(0, 0, 0, 0.3);
+  --dropshadow-lg: #000000;
 }

@@ -28,11 +28,11 @@
 }
 
 .filterBtn:hover:not(:disabled) {
-  background-color: var(--bg-strong);
+  background-image: linear-gradient(var(--role-hover), var(--role-hover));
 }
 
 .filterBtn:active:not(:disabled) {
-  background-color: var(--bg-muted);
+  background-image: linear-gradient(var(--role-pressed), var(--role-pressed));
 }
 
 .filterBtn:focus-visible {

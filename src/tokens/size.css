@@ -1,0 +1,24 @@
+/* HDS Component Size Tokens
+ * 출처: Figma 🖤 HDS Variables › Semantic (component/icon/* · component/button/*), 2026-12-08 동기화
+ */
+
+:root {
+  /* Icon — component/icon/icon-N (기본 24) */
+  --icon-12: 12px;
+  --icon-16: 16px;
+  --icon-20: 20px;
+  --icon-24: 24px;
+  --icon-32: 32px;
+  --icon-48: 48px;
+
+  /* Button 높이 — component/button/button-N */
+  --button-24: 24px;
+  --button-28: 28px;
+  --button-32: 32px;
+  --button-40: 40px;
+  --button-48: 48px;
+  --button-56: 56px;
+  --button-60: 60px;
+  --button-72: 72px;
+  --button-80: 80px;
+}

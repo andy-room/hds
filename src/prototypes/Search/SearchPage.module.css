@@ -262,7 +262,7 @@
   color: var(--typography-black-100);
   cursor: pointer;
 }
-.sortOption:hover { background: var(--bg-faint); }
+.sortOption:hover { background: var(--role-hover); }
 .sortOptionActive { font-weight: 700; color: #FA2E43; }
 
 .filterBtn {
@@ -346,7 +346,7 @@
   cursor: pointer;
   transition: background 0.1s;
 }
-.contentCard:hover { background: var(--bg-faint); }
+.contentCard:hover { background: var(--role-hover); }
 
 .thumbnail {
   width: 72px;
@@ -354,7 +354,7 @@
   flex-shrink: 0;
   border-radius: 6px;
   overflow: hidden;
-  background: var(--bg-strong);
+  background: var(--bg-ghost);
 }
 
 .thumbnailPlaceholder {
@@ -435,7 +435,7 @@
   cursor: pointer;
   transition: background 0.1s;
 }
-.skillCard:hover { background: var(--bg-faint); }
+.skillCard:hover { background: var(--role-hover); }
 
 .skillIcon {
   display: flex;
@@ -477,7 +477,7 @@
   cursor: pointer;
   transition: background 0.1s;
 }
-.careerCard:hover { background: var(--bg-faint); }
+.careerCard:hover { background: var(--role-hover); }
 
 .careerIcon {
   display: flex;

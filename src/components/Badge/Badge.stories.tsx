@@ -64,7 +64,7 @@ export const Dot: Story = {
       <div style={{ position: 'relative', display: 'inline-flex' }}>
         <span style={{
           width: 40, height: 40, borderRadius: 'var(--radius-full)',
-          background: 'var(--bg-muted)', display: 'block'
+          background: 'var(--bg-faint)', display: 'block'
         }} />
         <BadgeDot style={{ position: 'absolute', top: 0, right: 0 }} />
       </div>

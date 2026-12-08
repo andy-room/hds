@@ -1,49 +1,17 @@
 /* HDS Shadow Tokens
- * Light mode 기준. Dark mode는 동일 토큰명에 별도 값 적용.
+ * 출처: Figma 🖤 HDS Effect Styles (drop shadow/* · feedback/background), 2026-12-08 동기화
+ * 그림자 색은 colors.css의 --dropshadow-sm · md · lg(라이트 · 다크 값이 따로 있음)를 씁니다.
  */
 
 :root {
-  --shadow-xs: 0px 1px 4px 0px rgba(0, 0, 0, 0.05);
-  --shadow-sm:
-    0px 1px 4px 0px rgba(0, 0, 0, 0.05),
-    0px 1px 4px 0px rgba(0, 0, 0, 0.1);
-  --shadow-md:
-    0px 1px 4px -1px rgba(0, 0, 0, 0.05),
-    0px 4px 4px -1px rgba(0, 0, 0, 0.1);
-  --shadow-lg:
-    0px 4px 4px -4px rgba(0, 0, 0, 0.05),
-    0px 16px 32px -4px rgba(0, 0, 0, 0.1);
-  --shadow-xl:
-    0px 4px 4px -4px rgba(0, 0, 0, 0.05),
-    0px 16px 16px -8px rgba(0, 0, 0, 0.1);
-  --shadow-2xl: 0px 16px 32px -8px rgba(0, 0, 0, 0.4);
-}
+  --shadow-xs:  0px 1px 4px 0px var(--dropshadow-sm);                                             /* 가장 약한 부유감 */
+  --shadow-sm:  0px 1px 4px 0px var(--dropshadow-sm), 0px 1px 4px 0px var(--dropshadow-md);         /* 기본 카드 */
+  --shadow-md:  0px 1px 4px -1px var(--dropshadow-sm), 0px 4px 4px -1px var(--dropshadow-md);       /* 강조 카드 */
+  --shadow-lg:  0px 4px 4px -4px var(--dropshadow-sm), 0px 16px 32px -4px var(--dropshadow-md);     /* 모달 */
+  --shadow-xl:  0px 4px 4px -4px var(--dropshadow-sm), 0px 16px 16px -8px var(--dropshadow-md);     /* 드롭다운 */
+  --shadow-2xl: 0px 16px 32px -8px var(--dropshadow-lg);                                            /* 최상위 레이어 */
 
-/* Dark mode — 불투명도를 높여 대비 보정 */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --shadow-xs: 0px 1px 4px 0px rgba(0, 0, 0, 0.15);
-    --shadow-sm:
-      0px 1px 4px 0px rgba(0, 0, 0, 0.15),
-      0px 1px 4px 0px rgba(0, 0, 0, 0.3);
-    --shadow-md:
-      0px 1px 4px -1px rgba(0, 0, 0, 0.15),
-      0px 4px 4px -1px rgba(0, 0, 0, 0.3);
-    --shadow-lg:
-      0px 4px 4px -4px rgba(0, 0, 0, 0.15),
-      0px 16px 32px -4px rgba(0, 0, 0, 0.3);
-  }
-}
-
-[data-theme='dark'] {
-  --shadow-xs: 0px 1px 4px 0px rgba(0, 0, 0, 0.15);
-  --shadow-sm:
-    0px 1px 4px 0px rgba(0, 0, 0, 0.15),
-    0px 1px 4px 0px rgba(0, 0, 0, 0.3);
-  --shadow-md:
-    0px 1px 4px -1px rgba(0, 0, 0, 0.15),
-    0px 4px 4px -1px rgba(0, 0, 0, 0.3);
-  --shadow-lg:
-    0px 4px 4px -4px rgba(0, 0, 0, 0.15),
-    0px 16px 32px -4px rgba(0, 0, 0, 0.3);
+  /* feedback/background — 토스트 등 피드백 배경 (Figma background blur 4) */
+  --shadow-feedback: 0px 4px 8px 0px rgba(0, 0, 0, 0.2);
+  --backdrop-feedback: blur(2px);
 }

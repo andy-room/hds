@@ -1,5 +1,5 @@
-/* HDS Liquid Tokens — Breakpoints
- * 5단계 반응형 모드: xsmall ~ xlarge
+/* HDS Liquid Tokens — Breakpoints · 레이아웃 간격
+ * 출처: Figma 🖤 HDS Variables › Liquid (xlarge · large · medium · small · xsmall), 2026-12-08 동기화
  */
 
 :root {
@@ -8,10 +8,37 @@
   --breakpoint-medium:  1024px;
   --breakpoint-large:   1440px;
   --breakpoint-xlarge:  2500px;
+
+  /* xsmall (~767) — 기본값 */
+  --container-gutter:   12px;  /* container-style/gutter */
+  --container-padding:  12px;  /* container-style/padding */
+  --comp-padding:       20px;  /* comp-style/comp-padding (모든 모드 같음) */
+  --comp-title-size:    20px;  /* comp-style/comp-title */
+  --comp-title-weight:  700;   /* comp-style/comp-title-weight */
+  --logo-space:         12px;
+  --icon-space:         8px;
+}
+
+/* small (768~1023) */
+@media (min-width: 768px) {
+  :root { --container-padding: 24px; }
+}
+/* medium (1024~1439) */
+@media (min-width: 1024px) {
+  :root { --logo-space: 20px; --icon-space: 16px; }
+}
+/* large (1440~2499) · xlarge (2500~) */
+@media (min-width: 1440px) {
+  :root { --container-gutter: 16px; --container-padding: 32px; }
 }
 
 /*
- * 사용 예시 (CSS media query):
+ * 화면 동작(Figma Liquid 불리언 · 문자열 변수 — CSS 값 아님)
+ * sidebar-view:  xlarge · large = 보임, medium 이하 = 숨김
+ * sidebar-state: large = close, 그 외 = open
+ * search-input:  xlarge · large = 검색 입력창, medium 이하 = 검색 아이콘(search-icon)
+ *
+ * 미디어 쿼리 범위
  * @media (max-width: 767px)  → xsmall
  * @media (max-width: 1023px) → small
  * @media (max-width: 1439px) → medium

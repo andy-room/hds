@@ -17,7 +17,7 @@
   align-items: center;
   justify-content: center;
   border-radius: var(--radius-full);
-  background-color: var(--bg-muted);
+  background-color: var(--bg-faint);
   color: var(--typography-black-60);
   font-family: var(--font-default);
   font-size: var(--text-12);

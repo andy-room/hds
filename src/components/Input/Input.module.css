@@ -265,7 +265,7 @@
 }
 
 .searchCommonBack:hover {
-  background: var(--bg-ghost);
+  background: var(--role-hover);
 }
 
 .searchCommonPill {

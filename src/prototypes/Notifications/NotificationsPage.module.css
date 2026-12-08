@@ -131,7 +131,7 @@
   position: relative;
   width: 36px;
   height: 20px;
-  background: var(--bg-strong);
+  background: var(--bg-ghost);
   border-radius: 999px;
   transition: background 0.2s;
   flex-shrink: 0;
@@ -185,7 +185,7 @@
   position: relative;
   transition: background 0.1s;
 }
-.card:hover { background: var(--bg-faint); }
+.card:hover { background: var(--role-hover); }
 .cardUnread { background: #FFF5F5; }
 .cardUnread:hover { background: #FFE9E9; }
 

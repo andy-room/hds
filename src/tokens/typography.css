@@ -1,36 +1,58 @@
 /* HDS Typography Tokens
+ * 출처: Figma 🖤 HDS Variables › Semantic (text · font · tracking) + Text Styles 22종, 2026-12-08 동기화
  * font/family/default → Pretendard (한글·한자·특수문자·heading·body 전체)
  * font/family/number  → SUIT (숫자·영문 전용)
  */
 
 :root {
-  /* Font families */
+  /* Font families — font/family/* */
   --font-default: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-number: 'SUIT', 'Pretendard', sans-serif;
 
-  /* Font sizes */
-  --text-12: 12px;
-  --text-14: 14px;
-  --text-16: 16px;
-  --text-18: 18px;
-  --text-20: 20px;
-  --text-24: 24px;
-  --text-28: 28px;
-  --text-32: 32px;
-  --text-40: 40px;
-  --text-48: 48px;
-  --text-64: 64px;
+  /* Font sizes — text/* */
+  --text-xs:   12px;
+  --text-sm:   14px;
+  --text-base: 16px;
+  --text-lg:   18px;
+  --text-xl:   20px;
+  --text-2xl:  24px;
+  --text-3xl:  28px;
+  --text-4xl:  32px;
+  --text-5xl:  40px;
+  --text-6xl:  48px;
+  --text-7xl:  64px;
 
-  /* Font weights */
-  --font-regular: 400;
-  --font-medium: 500;
-  --font-bold: 700;
+  /* 숫자 이름(텍스트 스타일 이름과 같은 크기) — 위 text/* 와 같은 값 */
+  --text-12: var(--text-xs);
+  --text-14: var(--text-sm);
+  --text-16: var(--text-base);
+  --text-18: var(--text-lg);
+  --text-20: var(--text-xl);
+  --text-24: var(--text-2xl);
+  --text-28: var(--text-3xl);
+  --text-32: var(--text-4xl);
+  --text-40: var(--text-5xl);
+  --text-48: var(--text-6xl);
+  --text-64: var(--text-7xl);
 
-  /* Line heights */
-  --leading-body: 1.6em;    /* body */
-  --leading-heading: 1.4em; /* heading */
+  /* Font weights — font/weight/* (Figma에서 (x) 표시된 thin · extralight · light · extrabold는 쓰지 않음) */
+  --font-normal:   400;
+  --font-regular:  var(--font-normal); /* 이전 이름 */
+  --font-medium:   500;
+  --font-semibold: 600;
+  --font-bold:     700;
+  --font-black:    900;
 
-  /* Letter spacing — body (size → tracking) */
+  /* Line heights — 텍스트 스타일 기준 */
+  --leading-body: 1.6em;    /* body-* 160% */
+  --leading-heading: 1.4em; /* heading-* 140% */
+
+  /* Letter spacing — tracking/* */
+  --tracking-tighter: -0.7px; /* heading-* */
+  --tracking-tight:   -0.5px; /* body-* */
+  --tracking-normal:  0px;
+
+  /* 크기별 em 환산(위 tracking을 글자 크기로 나눈 값) — body 12~18 = -0.5px, heading 20~64 = -0.7px */
   --tracking-12: -0.0417em;
   --tracking-14: -0.0357em;
   --tracking-16: -0.0313em;
@@ -43,3 +65,47 @@
   --tracking-48: -0.0146em;
   --tracking-64: -0.0109em;
 }
+
+/* ─── Text Styles — Figma 텍스트 스타일 22종 ───
+ * heading/heading-N(weight) → .hds-heading-N-weight (140%, tracking-tighter)
+ * body/body-N(weight)       → .hds-body-N-weight    (160%, tracking-tight)
+ */
+.hds-heading-20-medium, .hds-heading-20-bold, .hds-heading-24-medium, .hds-heading-24-bold,
+.hds-heading-28-medium, .hds-heading-28-bold, .hds-heading-32-bold, .hds-heading-40-bold,
+.hds-heading-48-bold, .hds-heading-64-bold {
+  font-family: var(--font-default);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-tighter);
+}
+.hds-body-12-regular, .hds-body-12-medium, .hds-body-12-bold,
+.hds-body-14-regular, .hds-body-14-medium, .hds-body-14-bold,
+.hds-body-16-regular, .hds-body-16-medium, .hds-body-16-bold,
+.hds-body-18-regular, .hds-body-18-medium, .hds-body-18-bold {
+  font-family: var(--font-default);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-tight);
+}
+
+.hds-heading-20-medium { font-size: var(--text-xl);  font-weight: var(--font-medium); } /* 소섹션 헤더 */
+.hds-heading-20-bold   { font-size: var(--text-xl);  font-weight: var(--font-bold); }   /* 강조 소제목 */
+.hds-heading-24-medium { font-size: var(--text-2xl); font-weight: var(--font-medium); } /* 페이지 서브 타이틀 */
+.hds-heading-24-bold   { font-size: var(--text-2xl); font-weight: var(--font-bold); }   /* 강조 헤더 */
+.hds-heading-28-medium { font-size: var(--text-3xl); font-weight: var(--font-medium); } /* 섹션 헤더 */
+.hds-heading-28-bold   { font-size: var(--text-3xl); font-weight: var(--font-bold); }   /* 주요 섹션 헤더 */
+.hds-heading-32-bold   { font-size: var(--text-4xl); font-weight: var(--font-bold); }   /* 페이지 타이틀 */
+.hds-heading-40-bold   { font-size: var(--text-5xl); font-weight: var(--font-bold); }   /* 히어로 섹션 타이틀 */
+.hds-heading-48-bold   { font-size: var(--text-6xl); font-weight: var(--font-bold); }   /* 대형 히어로 타이틀 */
+.hds-heading-64-bold   { font-size: var(--text-7xl); font-weight: var(--font-bold); }   /* 랜딩 페이지 메인 타이틀 */
+
+.hds-body-12-regular { font-size: var(--text-xs);   font-weight: var(--font-normal); } /* 캡션, 보조 정보 */
+.hds-body-12-medium  { font-size: var(--text-xs);   font-weight: var(--font-medium); }
+.hds-body-12-bold    { font-size: var(--text-xs);   font-weight: var(--font-bold); }
+.hds-body-14-regular { font-size: var(--text-sm);   font-weight: var(--font-normal); } /* 보조 본문, 툴팁 */
+.hds-body-14-medium  { font-size: var(--text-sm);   font-weight: var(--font-medium); }
+.hds-body-14-bold    { font-size: var(--text-sm);   font-weight: var(--font-bold); }
+.hds-body-16-regular { font-size: var(--text-base); font-weight: var(--font-normal); } /* 기본 본문 */
+.hds-body-16-medium  { font-size: var(--text-base); font-weight: var(--font-medium); }
+.hds-body-16-bold    { font-size: var(--text-base); font-weight: var(--font-bold); }
+.hds-body-18-regular { font-size: var(--text-lg);   font-weight: var(--font-normal); } /* 강조 본문, 리드 텍스트 */
+.hds-body-18-medium  { font-size: var(--text-lg);   font-weight: var(--font-medium); }
+.hds-body-18-bold    { font-size: var(--text-lg);   font-weight: var(--font-bold); }

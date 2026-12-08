@@ -1,5 +1,8 @@
-/* HDS Design Tokens — entry point */
+/* HDS Design Tokens — entry point
+ * 출처: Figma 🖤 HDS (ACoyfy1EcWnzwBDPZ39vIz), 2026-12-08 동기화
+ */
 
+@import './atomic.css';
 @import './colors.css';
 @import './typography.css';
 @import './spacing.css';
@@ -7,3 +10,4 @@
 @import './border.css';
 @import './shadow.css';
 @import './breakpoints.css';
+@import './size.css';

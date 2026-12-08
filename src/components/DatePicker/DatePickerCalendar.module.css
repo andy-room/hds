@@ -60,7 +60,7 @@
 }
 
 .navBtn:hover {
-  background-color: var(--bg-ghost);
+  background-color: var(--role-hover);
 }
 
 .navBtn:active {
@@ -173,7 +173,7 @@
 
 /* Hover for unselected current-month dates */
 .dateCell:not(.outOfMonth):not(.active):hover {
-  background-color: var(--bg-strong);
+  background-color: var(--role-hover);
 }
 
 /* Dark mode */

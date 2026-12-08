@@ -5,7 +5,7 @@
   justify-content: center;
   gap: 4px;
   border: none;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   font-family: var(--font-default);
   font-size: var(--text-14);
   font-weight: var(--font-medium);
@@ -33,14 +33,14 @@
 .primary:active:not(:disabled) { filter: brightness(0.85); }
 
 .neutral {
-  background-color: #292A2D;
+  background-color: var(--interaction-button-neutral);
   color: var(--typography-white-100);
 }
 .neutral:hover:not(:disabled) { background-color: #3A3B3F; }
 .neutral:active:not(:disabled) { background-color: #1C1D1F; }
 
 .subtle {
-  background-color: #70737C;
+  background-color: var(--interaction-button-subtle);
   color: var(--typography-white-100);
 }
 .subtle:hover:not(:disabled) { background-color: #7E8189; }
@@ -51,8 +51,8 @@
   color: var(--typography-black-100);
   box-shadow: inset 0 0 0 1px var(--line-outline);
 }
-.outline:hover:not(:disabled) { background-color: var(--bg-strong); }
-.outline:active:not(:disabled) { background-color: var(--bg-muted); }
+.outline:hover:not(:disabled) { background-image: linear-gradient(var(--role-hover), var(--role-hover)); }
+.outline:active:not(:disabled) { background-image: linear-gradient(var(--role-pressed), var(--role-pressed)); }
 
 /* ── Button Icon Variants ── */
 .icon-solid {
@@ -67,19 +67,19 @@
   color: var(--typography-black-100);
   box-shadow: inset 0 0 0 1px var(--line-outline);
 }
-.icon-outline:hover:not(:disabled) { background-color: var(--bg-strong); }
-.icon-outline:active:not(:disabled) { background-color: var(--bg-muted); }
+.icon-outline:hover:not(:disabled) { background-image: linear-gradient(var(--role-hover), var(--role-hover)); }
+.icon-outline:active:not(:disabled) { background-image: linear-gradient(var(--role-pressed), var(--role-pressed)); }
 
-/* ── Sizes (height + padding) ── */
-.xxxs { height: 24px; padding: 0 8px; font-size: var(--text-12); }
+/* ── Sizes (height + padding + radius) — Figma: 24 xs · 28~48 sm · 56~60 md · 72~80 lg ── */
+.xxxs { height: 24px; padding: 0 8px; font-size: var(--text-12); border-radius: var(--radius-xs); }
 .xxs  { height: 28px; padding: 0 10px; font-size: var(--text-12); }
 .xs   { height: 32px; padding: 0 12px; font-size: var(--text-14); }
 .sm   { height: 40px; padding: 0 16px; font-size: var(--text-14); }
 .md   { height: 48px; padding: 0 20px; font-size: var(--text-16); }
-.lg   { height: 56px; padding: 0 24px; font-size: var(--text-16); }
-.xl   { height: 60px; padding: 0 24px; font-size: var(--text-18); }
-.xxl  { height: 72px; padding: 0 28px; font-size: var(--text-18); }
-.xxxl { height: 80px; padding: 0 32px; font-size: var(--text-20); }
+.lg   { height: 56px; padding: 0 24px; font-size: var(--text-16); border-radius: var(--radius-md); }
+.xl   { height: 60px; padding: 0 24px; font-size: var(--text-18); border-radius: var(--radius-md); }
+.xxl  { height: 72px; padding: 0 28px; font-size: var(--text-18); border-radius: var(--radius-lg); }
+.xxxl { height: 80px; padding: 0 32px; font-size: var(--text-20); border-radius: var(--radius-lg); }
 
 /* icon button is square */
 .btnIcon.xxxs { width: 24px; padding: 0; }
@@ -99,7 +99,7 @@
   gap: 4px;
   padding: 0 4px;
   border: none;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-xs);
   background: transparent;
   color: var(--typography-black-100);
   font-family: var(--font-default);
@@ -110,8 +110,8 @@
   transition: background-color 0.15s;
   -webkit-tap-highlight-color: transparent;
 }
-.ghostText:hover:not(:disabled) { background-color: var(--bg-ghost); }
-.ghostText:active:not(:disabled) { background-color: rgba(23, 23, 25, 0.1); }
+.ghostText:hover:not(:disabled) { background-color: var(--role-hover); }
+.ghostText:active:not(:disabled) { background-color: var(--role-pressed); }
 
 /* ── Ghost Icon ── */
 .ghostIcon {
@@ -127,16 +127,16 @@
   transition: background-color 0.15s;
   -webkit-tap-highlight-color: transparent;
 }
-.ghostIcon:hover:not(:disabled) { background-color: var(--bg-ghost); }
-.ghostIcon:active:not(:disabled) { background-color: rgba(23, 23, 25, 0.1); }
+.ghostIcon:hover:not(:disabled) { background-color: var(--role-hover); }
+.ghostIcon:active:not(:disabled) { background-color: var(--role-pressed); }
 
-/* ghost-icon sizes (padding scales with icon) */
-.ghost-xs  { padding: 2px; }
-.ghost-sm  { padding: 4px; }
+/* ghost-icon sizes (padding scales with icon) — Figma radius: xs · sm = xs, md · lg · xl = sm, xxl = md */
+.ghost-xs  { padding: 2px; border-radius: var(--radius-xs); }
+.ghost-sm  { padding: 4px; border-radius: var(--radius-xs); }
 .ghost-md  { padding: 4px; }
 .ghost-lg  { padding: 4px; }
 .ghost-xl  { padding: 6px; }
-.ghost-xxl { padding: 8px; }
+.ghost-xxl { padding: 8px; border-radius: var(--radius-md); }
 
 /* ── Shared disabled ── */
 .disabled {

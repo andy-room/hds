@@ -36,7 +36,7 @@ function IconGallery() {
             flex: 1,
             padding: '8px 12px',
             border: '1px solid var(--line-outline)',
-            borderRadius: 'var(--radius-md)',
+            borderRadius: 'var(--radius-sm)',
             fontSize: 'var(--text-14)',
             fontFamily: 'var(--font-default)',
             outline: 'none',
@@ -48,7 +48,7 @@ function IconGallery() {
           style={{
             padding: '8px 12px',
             border: '1px solid var(--line-outline)',
-            borderRadius: 'var(--radius-md)',
+            borderRadius: 'var(--radius-sm)',
             fontSize: 'var(--text-14)',
             fontFamily: 'var(--font-default)',
           }}
@@ -81,7 +81,7 @@ function IconGallery() {
               gap: 6,
               padding: '12px 8px',
               border: '1px solid var(--line-layout)',
-              borderRadius: 'var(--radius-md)',
+              borderRadius: 'var(--radius-sm)',
               background: 'var(--bg-surface)',
               cursor: 'pointer',
             }}
